@@ -29,7 +29,7 @@ I study Finance and Fintech at UD. I will be a financial advisor after graduatio
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
-
+- [My second project](projects/project-2.md)
 ## Contact
 
 - LinkedIn: (paste your LinkedIn link here, or delete this line)
